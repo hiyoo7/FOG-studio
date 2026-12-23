@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">FOG</string>
+    <string name="brand_part_badge">PART 1 • KHMER SRT</string>
+    <string name="hero_tagline">Video &amp; Audio to Natural Khmer Subtitles</string>
+    <string name="hero_subtitle">Upload unlimited videos or MP3 files. Extract audio, transcribe speech with timestamps, refine natural Khmer translations, and export timed .srt files.</string>
+    <string name="upload_zone_title">Drop video or MP3 to start</string>
+    <string name="upload_zone_subtitle">Tap to pick one or multiple files • Unlimited uploads</string>
+    <string name="upload_button_label">Choose Files</string>
+    <string name="pipeline_title">Live Pipeline</string>
+    <string name="stage_uploading">Uploading</string>
+    <string name="stage_extracting">Extracting Audio</string>
+    <string name="stage_transcribing">Transcribing</string>
+    <string name="stage_translating">Translating</string>
+    <string name="stage_creating_srt">Creating SRT</string>
+    <string name="stage_ready">Ready</string>
+    <string name="stage_error">Failed</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_queue">Jobs</string>
+    <string name="nav_editor">Editor</string>
+    <string name="toggle_theme">Toggle light or dark mode</string>
+    <string name="download_srt">Download Khmer SRT</string>
+    <string name="share_srt">Share SRT</string>
+    <string name="copy_srt">Copy SRT</string>
+    <string name="rebuild_srt">Update SRT</string>
+    <string name="empty_queue_title">No jobs yet</string>
+    <string name="empty_queue_subtitle">Pick any MP4, MOV, MKV, AVI, WebM, or MP3 file to start generating timed Khmer subtitles.</string>
+    <string name="empty_editor_title">Select a transcript</string>
+    <string name="empty_editor_subtitle">Complete a job or open one from your queue to review and edit Original + Khmer cues before downloading your SRT.</string>
+    <string name="unlimited_badge">Unlimited Uploads</string>
+    <string name="add_cue">Add Cue</string>
+    <string name="tab_edit_cues">Edit Cues</string>
+    <string name="tab_raw_srt">SRT Preview</string>
+    <string name="retry_job">Retry</string>
+    <string name="delete_job">Delete</string>
+    <string name="open_editor">Edit &amp; Export</string>
+</resources>
